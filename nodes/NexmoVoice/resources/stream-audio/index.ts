@@ -156,7 +156,7 @@ export const streamAudioDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Stream Url",
+			"displayName": "Stream URL",
 			"name": "stream_url",
 			"type": "json",
 			"default": "[\n  \"https://example.com/waiting.mp3\"\n]",

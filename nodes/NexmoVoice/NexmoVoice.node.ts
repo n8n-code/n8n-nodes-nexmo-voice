@@ -6,14 +6,14 @@ import { playDtmfDescription } from './resources/play-dtmf';
 
 export class NexmoVoice implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-voice',
+		displayName: 'Nexmo Voice',
 		name: 'N8nDevNexmoVoice',
 		icon: { light: 'file:./nexmo-voice.svg', dark: 'file:./nexmo-voice.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Voice API lets you create outbound calls, control in-progress calls and get information about historical calls. More information about the Voice API can be found at <https://developer.nexmo.com..',
-		defaults: { name: 'nexmo-voice' },
+		defaults: { name: 'Nexmo Voice' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

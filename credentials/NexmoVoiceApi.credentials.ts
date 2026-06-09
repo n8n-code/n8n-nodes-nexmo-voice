@@ -8,7 +8,7 @@ import type {
 export class NexmoVoiceApi implements ICredentialType {
 	name = 'N8nDevNexmoVoiceApi';
 
-	displayName = 'nexmo-voice API';
+	displayName = 'Nexmo Voice API';
 
 	icon: Icon = { light: 'file:../nodes/NexmoVoice/nexmo-voice.svg', dark: 'file:../nodes/NexmoVoice/nexmo-voice.dark.svg' };
 
@@ -22,7 +22,7 @@ export class NexmoVoiceApi implements ICredentialType {
 			default: 'https://api.nexmo.com/v1/calls',
 			required: true,
 			placeholder: 'https://api.nexmo.com/v1/calls',
-			description: 'The base URL of your nexmo-voice API server',
+			description: 'The base URL of your Nexmo Voice API server',
 		},
 		{
 			displayName: 'API Key',

@@ -53,12 +53,38 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Calls | Get details of your calls, Post create an outbound call, Get detail of a specific call, Put modify an in progress call |
-| Stream Audio | Delete stop playing an audio file into a call, Put play an audio file into a call |
-| Play TTS | Delete stop text to speech in a call, Put play text to speech into a call |
-| Play DTMF | Put play dtmf tones into a call |
+<details>
+<summary><b>Calls</b> (4 operations)</summary>
+
+- Get details of your calls
+- Post Create an outbound call
+- Get detail of a specific call
+- Put Modify an in progress call
+
+</details>
+
+<details>
+<summary><b>Stream Audio</b> (2 operations)</summary>
+
+- Delete Stop playing an audio file into a call
+- Put Play an audio file into a call
+
+</details>
+
+<details>
+<summary><b>Play TTS</b> (2 operations)</summary>
+
+- Delete Stop text to speech in a call
+- Put Play text to speech into a call
+
+</details>
+
+<details>
+<summary><b>Play DTMF</b> (1 operations)</summary>
+
+- Put Play DTMF tones into a call
+
+</details>
 
 ---
 

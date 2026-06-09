@@ -216,7 +216,7 @@ export const playTtsDescription: INodeProperties[] = [
 					"value": "hu-HU"
 				},
 				{
-					"name": "Id ID",
+					"name": "ID ID",
 					"value": "id-ID"
 				},
 				{
